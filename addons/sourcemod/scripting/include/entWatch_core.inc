@@ -14,7 +14,7 @@
 //  Versioning
 // ============================================================================
 
-#define EW_VERSION          "4.2.64"
+#define EW_VERSION          "4.2.65"
 #define EW_VERSION_CONFIG   2
 
 

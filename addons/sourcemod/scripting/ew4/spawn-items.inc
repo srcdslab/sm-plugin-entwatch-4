@@ -151,6 +151,12 @@ bool SpawnItemForClient(int iAdmin, int iTarget, int iConfigIndex, bool bStrip)
 //----------------------------------------------------------------------------------------------------
 public Action Command_SpawnItem(int iClient, int iArgs)
 {
+	if (!iClient)
+	{
+		ReplyToCommand(iClient, "[SM] %t", "Command is in-game only");
+		return Plugin_Handled;
+	}
+
 	if (!IsClientInGame(iClient))
 		return Plugin_Handled;
 
